@@ -28,8 +28,8 @@ def inspect_pdf(path: str):
             print(text[:400])
             print("...")
 
-        if i >= 10:
-            print("\n Stoped at page 10")
+        if i >= 9:
+            print("\n Stopped at page 10")
             break
 
 
